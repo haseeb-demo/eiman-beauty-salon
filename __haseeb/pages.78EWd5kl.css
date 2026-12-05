@@ -1,0 +1,1 @@
+:root{scroll-behavior:smooth}@keyframes slide-up{0%{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}.animate-slide-up{animation:.6s ease-out forwards slide-up}
